@@ -26,7 +26,7 @@
 
 
 
-        fetch("http://localhost:9000/api/ipwd",{
+        fetch("https://semimy112.onrender.com/api/ipwd",{
 
             method: 'POST',
 
@@ -71,7 +71,7 @@
 
         //fetch                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               "
 
-        fetch('http://localhost:9000/api/ipwd', {mode:'cors'})
+        fetch('https://semimy112.onrender.com/api/ipwd', {mode:'cors'})
 
         .then(response=>{
 
@@ -151,7 +151,7 @@
 
         location.reload();
 
-        fetch('http://localhost:9000/api/ipwd',{
+        fetch('https://semimy112.onrender.com/api/ipwd',{
 
             method:"DELETE",
 
@@ -181,7 +181,7 @@
 
     function updateMember(id){
 
-        fetch(`http://localhost:9000/api/ipwd`)
+        fetch(`https://semimy112.onrender.com/api/ipwd`)
 
         .then(response => response.json())
 
@@ -236,7 +236,7 @@
 
         let formData={fname,lname,email,username,password,email,role, idnumber, id};
 
-        fetch('http://localhost:9000/api/ipwd',{
+        fetch('https://semimy112.onrender.com/api/ipwd',{
 
             method: 'PUT',
 
